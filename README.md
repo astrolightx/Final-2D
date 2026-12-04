@@ -5,7 +5,7 @@ OKAY so there were so many technical errors I had which was really frustrating b
 
 
 ### Milestone 2
-TODO.
+I had this one technical error with the game over UI, it would show "Final Score" instead of what the rubric/example had which was the "Common: # Uncommon: #, Rare: #." So I obviously knew it was with the script. I looked at the GameOverUI script and noticed a common factor popping up: _itemstring. I realized that I was using the same _itemString for all the rarity levels so I changed it to include the common, uncommon, rare tex instead. Then I took a look at the Activate() method because the same _itemstring was showing in it. So, I did the same thing: change the _itemstring to the different rarity levels. 
 
 ## Playtesting Reports
 ### Milestone 1

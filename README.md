@@ -17,7 +17,7 @@ To Nia: I saw you don't have a jumping animation, I don't know if it's because y
 
 ### Milestone 2
 #### Report 1
-TODO.
+To Harini: I played the game and the jump is a bit strange. I dont think you need to worry a lot about it but if you really want, just change it in the player settings. Its gonna be the gravity scale or the jump force. You can mess with the settings a bit and tweak it to your liking. But thats only if you care a lot about the jump. The main bug I saw was the jump animation and kick. When you jump and kick in the air, the kick animation doesnt play. If it does, theres a delay in it. When I was kicking the items and jumping around a lot, it was just in the idle position for most of it. This is probably because theres no transition for jump to kick so the game/code registers first the jumping animation to its completion THEN it'll do the kick, which is why theres a delay in the kicking. 
 
 #### Report 2
 TODO.
